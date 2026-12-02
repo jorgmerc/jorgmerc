@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Jorge! 👋
 
-<!--
-**jorgmerc/jorgmerc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science and Artificial Intelligence Engineering student at ESPOL.
 
-Here are some ideas to get you started:
+### About Me
+- 📊 Interested in Data Analysis and Data Science.
+- 🤖 Learning about Artificial Intelligence and Machine Learning.
+- 💻 Practicing programming with Java, Python and SQL.
+- 🚀 Building projects to improve my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies I'm Learning
+- Java
+- Python
+- MySQL
+- Git and GitHub
+
+### Goals
+Develop practical projects and build solutions using data and artificial intelligence.
